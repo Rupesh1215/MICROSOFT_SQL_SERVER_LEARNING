@@ -5,3 +5,9 @@
 SELECT * 
 FROM customers
 ORDER BY score DESC
+
+-- Lowest Score first
+
+SELECT *
+FROM customers
+ORDER BY score ASC
