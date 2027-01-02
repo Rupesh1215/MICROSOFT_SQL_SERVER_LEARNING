@@ -15,3 +15,14 @@ SELECT
 	FirstName,
 	LastName
 FROM Sales.Customers
+
+-- Changing the order
+SELECT 
+	FirstName,
+	LastName
+FROM Sales.Customers
+EXCEPT
+SELECT 
+	FirstName,
+	LastName
+FROM Sales.Employees
